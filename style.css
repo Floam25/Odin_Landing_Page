@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter";
+}
+
+a {
+    text-decoration: none;
+    color: #e5e7eb;
+}
+
+.hero-page {
+    background-color: #1f2937;
+    display: block;
+}
+
+.links {
+    font-size: 18px;
+    display: flex;
+    gap: 30px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20vw;
+}
+
+.logo {
+    color: #f9faf8;
+    font-weight: 900;
+    font-size: 32px;
+}
+
+
+.text-image-block {
+    display: flex;
+    padding: 100px 20vw;
+    gap: 20px;
+}
+
+
+.text-block {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.image-block {
+    flex: 1;
+    background-color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f9faf8;
+}
+
+.block-title {
+    color: #f9faf8;
+    font-weight: 900;
+    font-size: 64px;
+}
+
+.block-subtitle {
+    color: #e5e7eb;
+    font-weight: 300;
+}
+
+.signup-button {
+    border: none;
+    background-color: #3882f6;
+    color: white;
+    font-weight: 700;
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.info-page {
+    display: block;
+    padding: 60px 20vw;
+}
+
+.info-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 52px;
+    margin-bottom: 40px;
+}
+
+.card-image {
+    background-color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    border-radius: 10px;
+    border: black solid 3px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+}
+
+.card-box {
+    display: flex;
+    gap: 20px;
+}
+
+.quote-page {
+    background-color: #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    padding: 100px 20vw;
+}
+
+
+.quote {
+    font-size: 48px;
+    font-weight: 200;
+}
+
+.author {
+    font-weight: 700;
+    font-size: 24px;
+    display: flex;
+    justify-content: end;
+}
+
+.signup-page {
+    padding: 100px 20vw;
+}
+
+.signup-box {
+    background-color: #3882f6;
+    border-radius: 10px;
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.signup-text {
+    display: flex;
+    flex-direction: column;
+    color: #f9faf8;
+}
+
+.signup-title {
+    font-weight: 800;
+    font-size: 24px;
+}
+
+.signup-subtitle {
+    font-weight: 200;
+}
+
+.signup-box .signup-button {
+    border: #f9faf8 solid 2px;
+}
+
+.footer {
+    background-color: #1f2937;
+    color: white;
+    padding: 35px;
+    display: flex;
+    justify-content: center;
+}
